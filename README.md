@@ -1,1 +1,2 @@
-Command-line tools for financial reference data. Built for humans, scripts and agents.
+I know where financial reference data breaks. Exchanges, trading systems, market infrastructure. Building CLI tools. 
+Personal projects; views are my own.
